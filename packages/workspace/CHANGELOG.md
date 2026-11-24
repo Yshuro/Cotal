@@ -1,5 +1,14 @@
 # @cotal-ai/workspace
 
+## 0.177.0
+
+### Patch Changes
+
+- d649b5f: A damaged extension manifest no longer blocks update preferences or `cotal ext root`, and `cotal ext list --json` reports the damage with repair guidance.
+- 24c84fe: Report a permission refusal when a connection using an explicit credential cannot check the project's authentication mode. The connection still stops before using the credential.
+- Updated dependencies [0bb3186]
+  - @cotal-ai/core@0.177.0
+
 ## 0.176.6
 
 ### Patch Changes
